@@ -1,0 +1,166 @@
+{
+ "live_2016_2026": {
+  "CNDR": {
+   "months": 131,
+   "cagr": 0.0055,
+   "vol": 0.0627,
+   "sharpe": -0.258,
+   "max_dd": -0.1857,
+   "worst_month": -0.0501,
+   "best_month": 0.0312,
+   "beta_spy": 0.047,
+   "corr_spy": 0.113
+  },
+  "BFLY": {
+   "months": 131,
+   "cagr": -0.0267,
+   "vol": 0.1093,
+   "sharpe": -0.406,
+   "max_dd": -0.3954,
+   "worst_month": -0.0797,
+   "best_month": 0.0714,
+   "beta_spy": -0.025,
+   "corr_spy": -0.034
+  },
+  "SPY": {
+   "months": 131,
+   "cagr": 0.1424,
+   "vol": 0.1499,
+   "sharpe": 0.81,
+   "max_dd": -0.2393,
+   "worst_month": -0.1246,
+   "best_month": 0.127
+  },
+  "PUT": {
+   "months": 131,
+   "cagr": 0.0798,
+   "vol": 0.0951,
+   "sharpe": 0.609,
+   "max_dd": -0.2068,
+   "worst_month": -0.1342,
+   "best_month": 0.0886,
+   "beta_spy": 0.554,
+   "corr_spy": 0.873
+  }
+ },
+ "back_1996_2015": {
+  "CNDR": {
+   "months": 239,
+   "cagr": 0.051,
+   "vol": 0.0738,
+   "sharpe": 0.39,
+   "max_dd": -0.1366,
+   "worst_month": -0.084,
+   "best_month": 0.0413
+  },
+  "BFLY": {
+   "months": 239,
+   "cagr": 0.0407,
+   "vol": 0.1146,
+   "sharpe": 0.196,
+   "max_dd": -0.3375,
+   "worst_month": -0.0858,
+   "best_month": 0.0997
+  },
+  "SPY": {
+   "months": 239,
+   "cagr": 0.0793,
+   "vol": 0.1528,
+   "sharpe": 0.42,
+   "max_dd": -0.508,
+   "worst_month": -0.1652,
+   "best_month": 0.1091
+  },
+  "PUT": {
+   "months": 107,
+   "cagr": 0.0574,
+   "vol": 0.1207,
+   "sharpe": 0.466,
+   "max_dd": -0.3266,
+   "worst_month": -0.1765,
+   "best_month": 0.0898
+  }
+ },
+ "full_1990_2026": {
+  "CNDR": {
+   "months": 442,
+   "cagr": 0.0488,
+   "vol": 0.0684,
+   "sharpe": 0.325,
+   "max_dd": -0.1896,
+   "worst_month": -0.084,
+   "best_month": 0.0489
+  },
+  "BFLY": {
+   "months": 442,
+   "cagr": 0.0341,
+   "vol": 0.1093,
+   "sharpe": 0.105,
+   "max_dd": -0.5336,
+   "worst_month": -0.0858,
+   "best_month": 0.0997
+  },
+  "SPY": {
+   "months": 370,
+   "cagr": 0.1012,
+   "vol": 0.1518,
+   "sharpe": 0.556,
+   "max_dd": -0.508,
+   "worst_month": -0.1652,
+   "best_month": 0.127
+  },
+  "PUT": {
+   "months": 238,
+   "cagr": 0.0697,
+   "vol": 0.1072,
+   "sharpe": 0.534,
+   "max_dd": -0.3266,
+   "worst_month": -0.1765,
+   "best_month": 0.0898
+  }
+ },
+ "by_vix_1990_2026": {
+  "<15": {
+   "months": 137,
+   "CNDR": 0.0049,
+   "BFLY": 0.0023,
+   "SPY": 0.0056
+  },
+  "15-20": {
+   "months": 142,
+   "CNDR": 0.0027,
+   "BFLY": 0.0002,
+   "SPY": 0.009
+  },
+  "20-30": {
+   "months": 130,
+   "CNDR": 0.0042,
+   "BFLY": 0.0066,
+   "SPY": 0.009
+  },
+  ">30": {
+   "months": 33,
+   "CNDR": 0.0071,
+   "BFLY": 0.0077,
+   "SPY": 0.0193
+  }
+ },
+ "live_spy_down5": {
+  "months": 11,
+  "CNDR": -0.016,
+  "BFLY": -0.0193,
+  "SPY": -0.0776
+ },
+ "live_spy_up5": {
+  "months": 23,
+  "CNDR": -0.0054,
+  "BFLY": -0.0183,
+  "SPY": 0.0714
+ },
+ "hypotheses": {
+  "H1_cndr_sharpe_gt_spy": false,
+  "H2_bfly_sharpe_gt_spy": false,
+  "H3_cndr_live_sharpe_ge_75pct_back": false,
+  "H4_cndr_worst_month_lt_half_spy": true
+ }
+}

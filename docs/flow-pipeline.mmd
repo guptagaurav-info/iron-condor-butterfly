@@ -1,0 +1,9 @@
+flowchart LR
+  A["Cboe CNDR, BFLY, PUT, VIX; SPY and bills (sha256 pinned)"] --> B["Month-end levels to monthly returns"]
+  B --> C["Back-calculated history: 1996–2015"]
+  B --> D["Live record after launch and study: 2016–2026"]
+  C --> E["Sharpe, drawdown, worst month vs SPY"]
+  D --> E
+  D --> F["Up and down months, VIX level at month start"]
+  E --> G["Verdict: four tests fixed in advance"]
+  F --> G
